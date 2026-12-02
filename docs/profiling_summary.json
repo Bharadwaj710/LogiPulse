@@ -1,0 +1,338 @@
+{
+  "olist_customers_dataset.csv": {
+    "size_mb": 8.62,
+    "row_count": 99441,
+    "col_count": 5,
+    "duplicate_rows": 0,
+    "columns": {
+      "customer_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 99441,
+        "sample_val": "06b8999e2fba1a1fbc88172c00ba8bc7"
+      },
+      "customer_unique_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 96096,
+        "sample_val": "861eff4711a542e4b93843c6dd7febb0"
+      },
+      "customer_zip_code_prefix": {
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 14994,
+        "sample_val": "14409"
+      },
+      "customer_city": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 4119,
+        "sample_val": "franca"
+      },
+      "customer_state": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 27,
+        "sample_val": "SP"
+      }
+    }
+  },
+  "olist_orders_dataset.csv": {
+    "size_mb": 16.84,
+    "row_count": 99441,
+    "col_count": 8,
+    "duplicate_rows": 0,
+    "columns": {
+      "order_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 99441,
+        "sample_val": "e481f51cbdc54678b7cc49136f2d6af7"
+      },
+      "customer_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 99441,
+        "sample_val": "9ef432eb6251297304e76186b10a928d"
+      },
+      "order_status": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 8,
+        "sample_val": "delivered"
+      },
+      "order_purchase_timestamp": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 98875,
+        "sample_val": "2017-10-02 10:56:33"
+      },
+      "order_approved_at": {
+        "dtype": "str",
+        "null_count": 160,
+        "null_pct": 0.16,
+        "unique_values": 90733,
+        "sample_val": "2017-10-02 11:07:15"
+      },
+      "order_delivered_carrier_date": {
+        "dtype": "str",
+        "null_count": 1783,
+        "null_pct": 1.79,
+        "unique_values": 81018,
+        "sample_val": "2017-10-04 19:55:00"
+      },
+      "order_delivered_customer_date": {
+        "dtype": "str",
+        "null_count": 2965,
+        "null_pct": 2.98,
+        "unique_values": 95664,
+        "sample_val": "2017-10-10 21:25:13"
+      },
+      "order_estimated_delivery_date": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 459,
+        "sample_val": "2017-10-18 00:00:00"
+      }
+    }
+  },
+  "olist_order_items_dataset.csv": {
+    "size_mb": 14.31,
+    "row_count": 112650,
+    "col_count": 7,
+    "duplicate_rows": 0,
+    "columns": {
+      "order_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 98666,
+        "sample_val": "00010242fe8c5a6d1ba2dd792cb16214"
+      },
+      "order_item_id": {
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 21,
+        "sample_val": "1"
+      },
+      "product_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 32951,
+        "sample_val": "4244733e06e7ecb4970a6e2683c13e61"
+      },
+      "seller_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 3095,
+        "sample_val": "48436dade18ac8b2bce089ec2a041202"
+      },
+      "shipping_limit_date": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 93318,
+        "sample_val": "2017-09-19 09:45:35"
+      },
+      "price": {
+        "dtype": "float64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 5968,
+        "sample_val": "58.9"
+      },
+      "freight_value": {
+        "dtype": "float64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 7010,
+        "sample_val": "13.29"
+      }
+    }
+  },
+  "olist_products_dataset.csv": {
+    "size_mb": 2.27,
+    "row_count": 32951,
+    "col_count": 9,
+    "duplicate_rows": 0,
+    "columns": {
+      "product_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 32951,
+        "sample_val": "1e9e8ef04dbcff4541ed26657ea517e5"
+      },
+      "product_category_name": {
+        "dtype": "str",
+        "null_count": 610,
+        "null_pct": 1.85,
+        "unique_values": 73,
+        "sample_val": "perfumaria"
+      },
+      "product_name_lenght": {
+        "dtype": "float64",
+        "null_count": 610,
+        "null_pct": 1.85,
+        "unique_values": 66,
+        "sample_val": "40.0"
+      },
+      "product_description_lenght": {
+        "dtype": "float64",
+        "null_count": 610,
+        "null_pct": 1.85,
+        "unique_values": 2960,
+        "sample_val": "287.0"
+      },
+      "product_photos_qty": {
+        "dtype": "float64",
+        "null_count": 610,
+        "null_pct": 1.85,
+        "unique_values": 19,
+        "sample_val": "1.0"
+      },
+      "product_weight_g": {
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.01,
+        "unique_values": 2204,
+        "sample_val": "225.0"
+      },
+      "product_length_cm": {
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.01,
+        "unique_values": 99,
+        "sample_val": "16.0"
+      },
+      "product_height_cm": {
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.01,
+        "unique_values": 102,
+        "sample_val": "10.0"
+      },
+      "product_width_cm": {
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.01,
+        "unique_values": 95,
+        "sample_val": "14.0"
+      }
+    }
+  },
+  "olist_order_payments_dataset.csv": {
+    "size_mb": 5.51,
+    "row_count": 103886,
+    "col_count": 5,
+    "duplicate_rows": 0,
+    "columns": {
+      "order_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 99440,
+        "sample_val": "b81ef226f3fe1789b1e8b2acac839d17"
+      },
+      "payment_sequential": {
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 29,
+        "sample_val": "1"
+      },
+      "payment_type": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 5,
+        "sample_val": "credit_card"
+      },
+      "payment_installments": {
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 24,
+        "sample_val": "8"
+      },
+      "payment_value": {
+        "dtype": "float64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 29077,
+        "sample_val": "99.33"
+      }
+    }
+  },
+  "olist_sellers_dataset.csv": {
+    "size_mb": 0.17,
+    "row_count": 3095,
+    "col_count": 4,
+    "duplicate_rows": 0,
+    "columns": {
+      "seller_id": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 3095,
+        "sample_val": "3442f8959a84dea7ee197c632cb2df15"
+      },
+      "seller_zip_code_prefix": {
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 2246,
+        "sample_val": "13023"
+      },
+      "seller_city": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 611,
+        "sample_val": "campinas"
+      },
+      "seller_state": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 23,
+        "sample_val": "SP"
+      }
+    }
+  },
+  "product_category_name_translation.csv": {
+    "size_mb": 0.0,
+    "row_count": 71,
+    "col_count": 2,
+    "duplicate_rows": 0,
+    "columns": {
+      "product_category_name": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 71,
+        "sample_val": "beleza_saude"
+      },
+      "product_category_name_english": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique_values": 71,
+        "sample_val": "health_beauty"
+      }
+    }
+  }
+}

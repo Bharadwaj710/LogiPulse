@@ -1,0 +1,2 @@
+# LogiPulse database package
+

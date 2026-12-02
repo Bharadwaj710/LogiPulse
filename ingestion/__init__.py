@@ -1,0 +1,2 @@
+# LogiPulse ingestion package
+

@@ -1,0 +1,46 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+.pytest_tmp/
+.coverage
+htmlcov/
+
+# Raw and processed datasets (never commit source data files)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.gz
+data/processed/*
+!data/processed/.gitkeep
+data/parquet/*
+!data/parquet/.gitkeep
+
+# Execution logs
+logs/*.log
+!logs/.gitkeep
+
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
