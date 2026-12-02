@@ -1,5 +1,7 @@
 # LogiPulse — E-Commerce Data Engineering & Analytics Platform
 
+[![LogiPulse CI](https://github.com/Bharadwaj710/LogiPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/Bharadwaj710/LogiPulse/actions/workflows/ci.yml)
+
 LogiPulse is a reproducible, end-to-end Python, PostgreSQL, and Apache Parquet data engineering platform built on the **Brazilian E-Commerce Public Dataset by Olist** (`451,535` raw rows across 7 relational CSV files).
 
 ---
@@ -40,11 +42,11 @@ flowchart LR
 ```
 
 Detailed diagrams and column specifications:
-- [System Architecture](file:///d:/LogiPulse/docs/architecture.md)
-- [Dimensional Data Model & ER Diagram](file:///d:/LogiPulse/docs/data_model.md)
-- [Complete Data Dictionary](file:///d:/LogiPulse/docs/data_dictionary.md)
-- [Analytical SQL Report](file:///d:/LogiPulse/docs/phase_4_analytics.md)
-- [Parquet Export Specification](file:///d:/LogiPulse/docs/phase_5_parquet.md)
+- [System Architecture](docs/architecture.md)
+- [Dimensional Data Model & ER Diagram](docs/data_model.md)
+- [Complete Data Dictionary](docs/data_dictionary.md)
+- [Analytical SQL Report](docs/phase_4_analytics.md)
+- [Parquet Export Specification](docs/phase_5_parquet.md)
 
 ---
 
@@ -101,6 +103,14 @@ DB_PASSWORD=your_secure_password_here
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -v
 ```
+
+---
+
+## Continuous Integration (GitHub Actions)
+LogiPulse runs automated end-to-end verification via [ci.yml](.github/workflows/ci.yml) on every push to `main`, pull request targeting `main`, and manual workflow dispatch:
+- **Runtime & Services:** `ubuntu-latest` with Python `3.13.3` (installing pinned `requirements.txt`) and an isolated `postgres:16` service container verified with `pg_isready` health checks.
+- **Pipeline & Integration Tests:** Downloads the 7 Olist datasets, executes `python main.py --stage all`, and runs `python -m pytest -v` (all 57 unit, integration, rollback, analytical, and Parquet tests against the disposable CI database).
+- **Inspecting Results:** View live run logs and test summaries under the **Actions** tab of the GitHub repository (`LogiPulse CI`).
 
 ---
 

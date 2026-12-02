@@ -1,0 +1,67 @@
+name: LogiPulse CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: End-to-End Pipeline & Pytest Suite
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: logipulse_db
+          POSTGRES_USER: logipulse_user
+          POSTGRES_PASSWORD: ci_ephemeral_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U logipulse_user -d logipulse_db"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+
+    env:
+      DB_HOST: localhost
+      DB_PORT: "5432"
+      DB_NAME: logipulse_db
+      DB_USER: logipulse_user
+      DB_PASSWORD: ci_ephemeral_password
+      LOG_LEVEL: INFO
+      DATA_DIR: data/raw
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13.3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.3"
+          cache: "pip"
+
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download Olist source datasets
+        run: python scripts/download_data.py
+
+      - name: Execute full LogiPulse pipeline
+        run: python main.py --stage all
+
+      - name: Run complete Pytest suite
+        run: python -m pytest -v
+
